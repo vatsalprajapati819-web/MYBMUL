@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMUL - Bharat Milk Union Limited | Premium Dairy Products</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f9f9f9;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .team-member:hover {
+            transform: scale(1.03);
+        }
+        .nav-link:hover {
+            color: #4f46e5;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d4edc909-5c77-4015-a0bb-325179d26317.png" alt="BMUL logo - A minimalistic dairy cow illustration with blue and white colors representing purity" class="h-12">
+                    <div class="ml-4">
+                        <div class="text-xl font-bold text-gray-800">BMUL</div>
+                        <div class="text-xs text-gray-600">Bharat Milk Union Limited</div>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#products" class="nav-link text-gray-700 hover:text-indigo-600">Products</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-indigo-600">About Us</a>
+                    <a href="#team" class="nav-link text-gray-700 hover:text-indigo-600">Our Team</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-indigo-600">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="outline-none">
+                        <svg class="w-6 h-6 text-gray-600" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" stroke="currentColor">
+                            <path d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="bg-blue-50 py-16">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Premium Dairy Products</h1>
+                    <p class="text-lg text-gray-600 mb-6">Experience the purest quality of dairy products, crafted with care and hygiene at BMUL. Our premium range is made from the freshest milk under strict quality control.</p>
+                    <div class="bg-green-100 border-l-4 border-green-500 p-4 mb-6">
+                        <p class="text-green-700">📦 <span class="font-semibold">Free Home Delivery</span> on all orders!</p>
+                    </div>
+                    <a href="#products" class="bg-indigo-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-indigo-700 transition duration-300">Shop Now</a>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/71de74db-2212-4200-83da-c36d03c5a831.png" alt="Beautiful display of BMUL dairy products including milk packets, cheese, butter, and yogurt arranged artistically on a clean wooden table with natural lighting" class="rounded-lg shadow-xl">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Our Premium Products</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Product 1 - Milk -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md border border-gray-100 transition duration-300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2ad41ca8-a48a-43ec-90c0-8a4032fc16be.png" alt="Fresh milk in glass bottle with condensation droplets showing it's chilled, placed on marble background" class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded">Premium</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Premium Milk (1L)</h3>
+                        <p class="text-gray-600 mb-4">Pure, pasteurized milk from grass-fed cows with 3.5% fat content.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-gray-800">₹75</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 - Paneer -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md border border-gray-100 transition duration-300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/43a4daa4-bf96-443a-923f-056844ece551.png" alt="Fresh white paneer cubes in a stainless steel bowl with fresh cilantro garnish and lemon slices around" class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">Bestseller</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Fresh Paneer (250g)</h3>
+                        <p class="text-gray-600 mb-4">Creamy, homemade-style paneer with high protein content.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-gray-800">₹120</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 - Dahi -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md border border-gray-100 transition duration-300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/08daefcb-ba92-4724-b643-579c5f9c212f.png" alt="Creamy white dahi in clay pot with golden spoon on wooden table with blurred green background" class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-yellow-100 text-yellow-800 text-xs font-semibold px-2.5 py-0.5 rounded">Traditional</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Homemade Dahi (500g)</h3>
+                        <p class="text-gray-600 mb-4">Thick, creamy yogurt made using traditional methods.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-gray-800">₹90</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 - Buttermilk -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md border border-gray-100 transition duration-300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/dfe5903a-91bc-4c72-b595-78502d87d299.png" alt="Glass of fresh buttermilk with mint leaves and cumin seeds floating on top, served on wooden tray" class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-0.5 rounded">Refreshing</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Traditional Buttermilk (1L)</h3>
+                        <p class="text-gray-600 mb-4">Cooling and digestive buttermilk with natural probiotics.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-gray-800">₹60</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 - Cookies -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md border border-gray-100 transition duration-300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/bd56709d-6446-430d-bb27-d94323fc8714.png" alt="Stack of golden brown dairy cookies with chocolate chips on rustic wooden table with milk glass" class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-red-100 text-red-800 text-xs font-semibold px-2.5 py-0.5 rounded">New</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Dairy Cookies (200g)</h3>
+                        <p class="text-gray-600 mb-4">Delicious cookies made with real butter and milk.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-gray-800">₹150</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 - Ghee -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md border border-gray-100 transition duration-300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ef2d5fc2-ae44-4b41-aad1-faac118fb8a1.png" alt="Jar of golden yellow pure ghee with wooden spoon and wheat grains scattered around on marble surface" class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-amber-100 text-amber-800 text-xs font-semibold px-2.5 py-0.5 rounded">Pure</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Pure Cow Ghee (500g)</h3>
+                        <p class="text-gray-600 mb-4">A2 ghee made using traditional bilona method.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-gray-800">₹550</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 - Cheese -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md border border-gray-100 transition duration-300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/801096c0-9b75-443e-bfb2-3da8adb8d4ff.png" alt="Assortment of different cheese varieties on wooden cheese board with grapes and crackers" class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-pink-100 text-pink-800 text-xs font-semibold px-2.5 py-0.5 rounded">Gourmet</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Artisanal Cheese (200g)</h3>
+                        <p class="text-gray-600 mb-4">Handcrafted cheese using European techniques.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-gray-800">₹350</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 - Flavored Milk -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-md border border-gray-100 transition duration-300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/27e9d3c6-6a60-4328-ae50-becfc8f91ef1.png" alt="Three glass bottles of flavored milk in chocolate, strawberry and banana flavors on marble countertop" class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-indigo-100 text-indigo-800 text-xs font-semibold px-2.5 py-0.5 rounded">Kids' Favorite</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Flavored Milk (200ml)</h3>
+                        <p class="text-gray-600 mb-4">Nutritious milk with natural flavors (Chocolate/Strawberry).</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-gray-800">₹50</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a58eaf2a-913c-4313-9a3e-c120f9099f31.png" alt="Modern dairy processing facility with stainless steel equipment and workers in white hygienic uniforms handling milk products" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">About BMUL</h2>
+                    <p class="text-gray-600 mb-4">BMUL (Bharat Milk Union Limited) is a premium dairy products manufacturer committed to delivering the highest quality, most hygienic dairy products to your family.</p>
+                    <p class="text-gray-600 mb-6">While our prices are slightly higher than market rates, this reflects our uncompromising standards in sourcing, processing, and packaging. Every product undergoes rigorous quality checks to ensure you receive only the best.</p>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Our Quality Promise</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <svg class="h-5 w-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">100% pure milk from carefully selected farms</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="h-5 w-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">No added preservatives or artificial colors</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="h-5 w-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">Hygienic processing in FDA-approved facilities</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="h-5 w-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-gray-600">Free home delivery for all orders</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Meet Our Team</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Team Member 1 -->
+                <div class="team-member bg-white rounded-lg overflow-hidden shadow-md transition duration-300 text-center p-6">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-white shadow-md">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f363e76d-995b-4fb9-ad85-0d3f36d22bc7.png" alt="Portrait of Param Patel, a professional indian man in white lab coat standing in dairy facility" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Param Patel</h3>
+                    <p class="text-indigo-600 font-medium mb-2">Chief Operator</p>
+                    <p class="text-gray-600 text-sm">Oversees all production operations maintaining our high standards</p>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="team-member bg-white rounded-lg overflow-hidden shadow-md transition duration-300 text-center p-6">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-white shadow-md">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9668cb30-75f5-45f1-a133-274e88167fc5.png" alt="Portrait of Deep Shingala, a professional indian man in business casual wear presenting charts" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Deep Shingala</h3>
+                    <p class="text-indigo-600 font-medium mb-2">Marketing Team</p>
+                    <p class="text-gray-600 text-sm">Coordinates all marketing and branding initiatives</p>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="team-member bg-white rounded-lg overflow-hidden shadow-md transition duration-300 text-center p-6">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-white shadow-md">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5614d928-01e5-44d5-bff2-3f3a54774011.png" alt="Portrait of Vatsal Prajapati, an executive in formal suit looking at camera with confidence" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Vatsal Prajapati</h3>
+                    <p class="text-indigo-600 font-medium mb-2">CEO</p>
+                    <p class="text-gray-600 text-sm">Chief Executive Officer leading company vision and strategy</p>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="team-member bg-white rounded-lg overflow-hidden shadow-md transition duration-300 text-center p-6">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-white shadow-md">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6cfec2b4-98a7-44c7-9d59-6fb0db8c6681.png" alt="Portrait of Tushar Wayal, a manager in shirt checking inventory in warehouse" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Tushar Wayal</h3>
+                    <p class="text-indigo-600 font-medium mb-2">Manager</p>
+                    <p class="text-gray-600 text-sm">Manages daily operations and team coordination</p>
+                </div>
+
+                <!-- Team Member 5 -->
+                <div class="team-member bg-white rounded-lg overflow-hidden shadow-md transition duration-300 text-center p-6">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-white shadow-md">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0b59d944-2bcc-4d0c-9923-5cf5a1c09511.png" alt="Portrait of Pritish Samal, a food technologist inspecting dairy products in lab" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Pritish Samal</h3>
+                    <p class="text-indigo-600 font-medium mb-2">Dairy Product Head</p>
+                    <p class="text-gray-600 text-sm">Ensures product quality and develops new offerings</p>
+                </div>
+
+                <!-- Team Member 6 -->
+                <div class="team-member bg-white rounded-lg overflow-hidden shadow-md transition duration-300 text-center p-6">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-white shadow-md">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e582c64c-974a-4cc6-bf09-26ed7bb528d8.png" alt="Portrait of Golu Kushva, a baker with flour on hands taking cookies from oven" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Golu Kushva</h3>
+                    <p class="text-indigo-600 font-medium mb-2">Baking Head</p>
+                    <p class="text-gray-600 text-sm">Oversees all bakery product development and production</p>
+                </div>
+
+                <!-- Team Member 7 -->
+                <div class="team-member bg-white rounded-lg overflow-hidden shadow-md transition duration-300 text-center p-6">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-white shadow-md">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0811f104-0aa9-4a5d-8c42-7be80f82fceb.png" alt="Portrait of Aritra Koley, a worker in dairy processing plant checking milk quality" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Aritra Koley</h3>
+                    <p class="text-indigo-600 font-medium mb-2">Worker</p>
+                    <p class="text-gray-600 text-sm">Hands-on production team ensuring quality at every step</p>
+                </div>
+
+                <!-- Team Member 8 -->
+                <div class="team-member bg-white rounded-lg overflow-hidden shadow-md transition duration-300 text-center p-6">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden border-4 border-white shadow-md">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/63758f19-2921-4504-a60d-43259ff33b4a.png" alt="Portrait of Dharmik, a young professional speaking at event with BMUL branding" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Dharmik</h3>
+                    <p class="text-indigo-600 font-medium mb-2">Promoter</p>
+                    <p class="text-gray-600 text-sm">Builds brand awareness and customer relationships</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Contact Us</h2>
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Get in Touch</h3>
+                        <form>
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-700 text-sm font-medium mb-2">Name</label>
+                                <input type="text" id="name" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-700 text-sm font-medium mb-2">Email</label>
+                                <input type="email" id="email" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="block text-gray-700 text-sm font-medium mb-2">Message</label>
+                                <textarea id="message" rows="4" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-indigo-600 text-white py-2 px-4 rounded-md hover:bg-indigo-700 transition duration-300">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-10">
+                    <div class="bg-white p-8 rounded-lg shadow-md h-full">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                    </svg>
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-gray-700">Phone Number</p>
+                                    <p class="text-lg font-medium text-gray-800">8799346151</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                    </svg>
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-gray-700">Email</p>
+                                    <p class="text-lg font-medium text-gray-800">info@bmuldairy.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    </svg>
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-gray-700">Address</p>
+                                    <p class="text-lg font-medium text-gray-800">BMUL Dairy Processing Plant, Industrial Area, Main Road, Gujarat, India - 382445</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <h4 class="text-lg font-semibold text-gray-800 mb-4">Business Hours</h4>
+                            <div class="space-y-2">
+                                <p class="text-gray-700"><span class="font-medium">Monday - Friday:</span> 8:00 AM - 8:00 PM</p>
+                                <p class="text-gray-700"><span class="font-medium">Saturday:</span> 9:00 AM - 6:00 PM</p>
+                                <p class="text-gray-700"><span class="font-medium">Sunday:</span> 10:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4465645e-261a-4bc8-8a61-f3204c65f8b5.png" alt="Small BMUL logo in white with minimalistic dairy cow icon" class="h-10">
+                        <div class="ml-3">
+                            <div class="text-xl font-bold">BMUL</div>
+                            <div class="text-xs text-gray-400">Bharat Milk Union Limited</div>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-gray-400 text-sm">Premium quality dairy products for your family's health and happiness.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4">Products</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#products" class="text-gray-400 hover:text-white transition">Milk</a></li>
+                            <li><a href="#products" class="text-gray-400 hover:text-white transition">Paneer</a></li>
+                            <li><a href="#products" class="text-gray-400 hover:text-white transition">Dahi</a></li>
+                            <li><a href="#products" class="text-gray-400 hover:text-white transition">Buttermilk</a></li>
+                            <li><a href="#products" class="text-gray-400 hover:text-white transition">Cookies</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4">Company</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#about" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                            <li><a href="#team" class="text-gray-400 hover:text-white transition">Our Team</a></li>
+                            <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">Careers</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4">Legal</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">Privacy Policy</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">Terms of Service</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">Shipping Policy</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">Returns & Refunds</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-sm text-gray-400 text-center">
+                <p>© 2023 Bharat Milk Union Limited (BMUL). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple form submission handler
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+
+        // Mobile menu toggle functionality would go here
+        // For simplicity, we'll just show an alert
+        document.querySelector('.md\\:hidden button').addEventListener('click', function() {
+            alert('Mobile menu would open here in a full implementation');
+        });
+
+        // Add to cart functionality
+        document.querySelectorAll('[class*="Add to Cart"]').forEach(button => {
+            button.addEventListener('click', function() {
+                const productName = this.closest('.product-card').querySelector('h3').textContent;
+                const productPrice = this.closest('.product-card').querySelector('[class*="text-2xl"]').textContent;
+                alert(`Added to cart: ${productName} - ${productPrice}`);
+            });
+        });
+    </script>
+</body>
+</html>
+
